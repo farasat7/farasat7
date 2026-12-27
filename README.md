@@ -26,7 +26,7 @@
 
 ## A quick introduction
 
-Hey, I'm **Farasat Shahkaar** — a Computer Science Engineering graduate-in-progress at **Galgotias University**.
+Hey, I'm **Farasat Shahkaar** - a Computer Science Engineering graduate-in-progress at **Galgotias University**.
 
 I like turning ideas into practical software. My projects have taken me across desktop billing software, e-commerce and an emotion-aware AI chatbot. I enjoy learning by building, exploring new tools and improving the details that make an application useful.
 
