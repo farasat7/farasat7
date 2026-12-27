@@ -86,17 +86,26 @@ I like turning ideas into practical software. My projects have taken me across d
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=111111" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;labelColor=111111" alt="Supabase" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Generative_AI-7657D5?style=flat-square&logo=googlebard&logoColor=white" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/Generative%20AI-7657D5?style=flat-square&amp;labelColor=111111" alt="Generative AI" />
 </p>
 
 ## GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=farasat7&show_icons=true&hide_border=true&theme=transparent&title_color=B9F27C&icon_color=9C8BFF&text_color=C8CDD1&ring_color=B9F27C" alt="Farasat's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farasat7&layout=compact&hide_border=true&theme=transparent&title_color=B9F27C&text_color=C8CDD1" alt="Most used languages" />
+
+  <a href="https://github.com/farasat7?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-MY%20REPOSITORIES-B9F27C?style=for-the-badge&labelColor=111418" alt="Explore repositories"/>
+  </a>
+
+  &nbsp;&nbsp;
+
+  <a href="https://github.com/farasat7?tab=overview">
+    <img src="https://img.shields.io/badge/GITHUB-VIEW%20ACTIVITY-9C8BFF?style=for-the-badge&labelColor=111418" alt="GitHub activity"/>
+  </a>
+
 </div>
 
 <div align="center">
