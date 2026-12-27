@@ -6,9 +6,8 @@
     <a href="https://farasat-shahkaar-dev.vercel.app/">
       <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-B9F27C?style=for-the-badge&labelColor=111418" alt="Portfolio" />
     </a>
-    <a href="https://www.linkedin.com/in/farasat-shahkaar">
-      <img src="https://img.shields.io/badge/LINKEDIN-Connect-9C8BFF?style=for-the-badge&labelColor=111418" alt="LinkedIn" />
-    </a>
+    <a href="https://www.linkedin.com/in/farasat-shahkaar">💼 LinkedIn</a>
+    &nbsp; · &nbsp;
     <a href="mailto:farasat7867@gmail.com">
       <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-F0B59D?style=for-the-badge&labelColor=111418" alt="Email" />
     </a>
