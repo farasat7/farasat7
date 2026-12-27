@@ -1,0 +1,54 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="0" x2="1180" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10151A"/>
+      <stop offset="0.55" stop-color="#12151D"/>
+      <stop offset="1" stop-color="#19152A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="130" y1="80" x2="800" y2="245" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9F27C"/>
+      <stop offset="0.52" stop-color="#9C8BFF"/>
+      <stop offset="1" stop-color="#F0B59D"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientTransform="matrix(310 170 -190 350 930 70)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#806BE5" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#806BE5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientTransform="matrix(260 125 -130 270 180 280)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9F27C" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#B9F27C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#D6E1E7" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#glow1)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#glow2)"/>
+  <path d="M760 22C870 98 875 185 1015 244C1093 277 1147 258 1200 226" stroke="url(#accent)" stroke-opacity=".36" stroke-width="2"/>
+  <path d="M720 3C823 77 831 160 956 215C1045 255 1118 241 1198 194" stroke="url(#accent)" stroke-opacity=".18" stroke-width="1.2"/>
+  <circle cx="914" cy="80" r="5" fill="#B9F27C"/>
+  <circle cx="914" cy="80" r="16" stroke="#B9F27C" stroke-opacity=".24"/>
+  <circle cx="1076" cy="204" r="4" fill="#9C8BFF"/>
+  <circle cx="1076" cy="204" r="15" stroke="#9C8BFF" stroke-opacity=".3"/>
+  <g opacity=".8">
+    <path d="M1000 64L1011 75L1000 86L989 75L1000 64Z" stroke="#F0B59D" stroke-opacity=".8"/>
+    <path d="M1120 100L1128 108L1120 116L1112 108L1120 100Z" fill="#B9F27C" fill-opacity=".7"/>
+    <path d="M840 222L847 229L840 236L833 229L840 222Z" fill="#9C8BFF"/>
+  </g>
+  <text x="76" y="78" fill="#B9F27C" font-family="monospace" font-size="15" letter-spacing="4">DEVELOPER PROFILE / 2026</text>
+  <text x="72" y="154" fill="#F4F3EE" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">Farasat Shahkaar</text>
+  <text x="76" y="198" fill="#C7CDD1" font-family="Arial, Helvetica, sans-serif" font-size="21">Software development · Python · Web · AI</text>
+  <rect x="76" y="230" width="165" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="76" y="264" fill="#9CA5AB" font-family="monospace" font-size="12" letter-spacing="2">BUILD / LEARN / IMPROVE</text>
+  <g transform="translate(1025 72)">
+    <circle cx="0" cy="0" r="48" stroke="#DDE6EB" stroke-opacity=".13"/>
+    <circle cx="0" cy="0" r="32" stroke="#B9F27C" stroke-opacity=".48"/>
+    <circle cx="0" cy="0" r="8" fill="#B9F27C"/>
+    <circle cx="0" cy="-32" r="4" fill="#9C8BFF"/>
+    <circle cx="27.7" cy="16" r="4" fill="#F0B59D"/>
+    <circle cx="-27.7" cy="16" r="4" fill="#B9F27C"/>
+    <path d="M0-32L0-8M27.7 16L7 4M-27.7 16L-7 4" stroke="#DDE6EB" stroke-opacity=".4"/>
+  </g>
+</svg>
